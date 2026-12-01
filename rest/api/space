@@ -1,1 +1,0 @@
-{"results":[{"id":1,"key":"ZZLAB","name":"ZZSRC owned test space","type":"global","status":"current","description":{"plain":{"value":"ZZ_VALID_STATIC_20261202"}},"_links":{"self":"/rest/api/space/ZZLAB","webui":"/spaces/ZZLAB"}}],"start":0,"limit":1,"size":1,"_links":{"base":"https://raw.githubusercontent.com/ctrl676/dycloud-probe/main"},"probe":"ZZ_VALID_STATIC_20261202"}
